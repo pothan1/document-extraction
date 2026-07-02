@@ -1,0 +1,28 @@
+# docextract dependencies
+#
+# IMPORTANT: install CPU torch FIRST (deterministic, avoids a CUDA build), THEN this file:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements.txt
+#
+# Docling pulls torch as a dependency; installing the CPU build first pins it.
+
+# --- Document parsing (Docling default pipeline + RapidOCR backend) ---
+# The [rapidocr] extra pulls onnxruntime; WITHOUT it OCR silently does nothing.
+docling[rapidocr]
+pypdfium2            # triage text-layer probe (permissive license; NOT PyMuPDF/AGPL)
+
+# --- Structured extraction (local LLM via Ollama) ---
+ollama
+pydantic>=2
+
+# --- Serving / storage / UI ---
+fastapi
+uvicorn[standard]
+sqlmodel
+python-multipart     # required by FastAPI for file uploads
+streamlit
+requests
+
+# --- Config ---
+python-dotenv
+truststore          # route TLS via the OS trust store (corporate SSL-proxy CA support)

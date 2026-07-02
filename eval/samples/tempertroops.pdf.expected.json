@@ -1,0 +1,25 @@
+{
+  "invoice_number": "31290",
+  "invoice_date": "2026-01-23",
+  "due_date": "2026-03-02",
+  "work_order_no": "WO-00529066",
+  "reference": null,
+  "account_number": null,
+  "vendor_name": "Temper Troops Air Conditioning and Refrigeration Pty Ltd",
+  "vendor_abn": "33 167 315 139",
+  "vendor_email": "info@tempertroops.com.au",
+  "bill_to_name": "Daikin Australia Pty Ltd",
+  "customer_name": "Ko Huang",
+  "subtotal": "777.50",
+  "gst_total": "77.75",
+  "invoice_total": "855.25",
+  "payments": "0.00",
+  "amount_due": "855.25",
+  "line_items": [
+    {"quantity": "1", "unit_price": "90.00", "amount": "90.00"},
+    {"quantity": "1", "unit_price": "120.00", "amount": "120.00"},
+    {"quantity": "1.5", "unit_price": "85.00", "amount": "127.50"},
+    {"quantity": "1", "unit_price": "80.00", "amount": "80.00"},
+    {"quantity": "1", "unit_price": "360.00", "amount": "360.00"}
+  ]
+}

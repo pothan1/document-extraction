@@ -1,0 +1,22 @@
+{
+  "invoice_number": "111452",
+  "invoice_date": "2026-01-29",
+  "due_date": "2026-03-02",
+  "work_order_no": "WO-00529430",
+  "reference": null,
+  "account_number": null,
+  "vendor_name": "Rowanair Pty Ltd",
+  "vendor_abn": "20 606 350 412",
+  "vendor_email": "admin@rowanair.com.au",
+  "bill_to_name": "Totally Workwear Townsville",
+  "customer_name": "Brendan Smith",
+  "subtotal": "320.00",
+  "gst_total": "32.00",
+  "invoice_total": "352.00",
+  "payments": "0.00",
+  "amount_due": "352.00",
+  "line_items": [
+    {"quantity": "1", "unit_price": "210.00", "amount": "210.00"},
+    {"quantity": "1", "unit_price": "110.00", "amount": "110.00"}
+  ]
+}

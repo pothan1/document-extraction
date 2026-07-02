@@ -1,0 +1,22 @@
+{
+  "invoice_number": "244518",
+  "invoice_date": "2026-01-28",
+  "due_date": "2026-02-11",
+  "work_order_no": "WO-00529390",
+  "reference": null,
+  "account_number": null,
+  "vendor_name": "Messina Air Conditioning and Refrigeration Pty Ltd",
+  "vendor_abn": "96 603 828 968",
+  "vendor_email": "info@messinaair.com.au",
+  "bill_to_name": "Daikin Australia Pty Ltd",
+  "subtotal": "350.00",
+  "gst_total": "35.00",
+  "invoice_total": "385.00",
+  "payments": "0.00",
+  "amount_due": "385.00",
+  "line_items": [
+    {"quantity": "1", "unit_price": "88.00", "gst": "8.00", "amount": "88.00"},
+    {"quantity": "1", "unit_price": "99.00", "gst": "9.00", "amount": "99.00"},
+    {"quantity": "1.5", "unit_price": "132.00", "gst": "18.00", "amount": "198.00"}
+  ]
+}

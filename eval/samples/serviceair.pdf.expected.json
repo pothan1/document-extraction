@@ -1,0 +1,22 @@
+{
+  "invoice_number": "37799",
+  "invoice_date": "2026-01-29",
+  "due_date": null,
+  "work_order_no": "WO-00529424",
+  "reference": null,
+  "account_number": null,
+  "vendor_name": "ServiceAIR",
+  "vendor_abn": "43 160 027 592",
+  "vendor_email": "accounts@serviceair.com.au",
+  "bill_to_name": "Daikin Australia Pty Ltd",
+  "subtotal": "390.00",
+  "gst_total": "39.00",
+  "invoice_total": "429.00",
+  "payments": "0.00",
+  "amount_due": "429.00",
+  "line_items": [
+    {"quantity": "1", "amount": "90.00"},
+    {"quantity": "1", "amount": "120.00"},
+    {"quantity": "1.5", "amount": "180.00"}
+  ]
+}

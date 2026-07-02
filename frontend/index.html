@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>docextract — Invoice AI</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">◳</div>
+        <div class="brand-text">
+          <div class="brand-name">docextract</div>
+          <div class="brand-sub">Invoice AI</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a class="nav-item" data-route="extract" href="#/extract">
+          <span class="nav-ico">⬆️</span><span>Extract</span>
+        </a>
+        <a class="nav-item" data-route="verify" href="#/verify">
+          <span class="nav-ico">✓</span><span>Verify</span>
+        </a>
+        <a class="nav-item" data-route="records" href="#/records">
+          <span class="nav-ico">▤</span><span>Records</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div id="apiStatus" class="status-pill status-wait">Connecting…</div>
+        <div class="sidebar-note">Runs locally · PP-OCRv6 + Qwen</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <div id="pageTitle" class="page-title">Extract</div>
+          <div id="pageSub" class="page-sub"></div>
+        </div>
+        <div id="topActions" class="top-actions"></div>
+      </header>
+      <section id="view" class="view"></section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>

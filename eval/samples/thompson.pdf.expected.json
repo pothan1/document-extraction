@@ -1,0 +1,16 @@
+{
+  "invoice_number": "87001",
+  "invoice_date": "2026-01-29",
+  "due_date": "2026-03-02",
+  "work_order_no": "WO-00529134",
+  "reference": null,
+  "account_number": null,
+  "vendor_name": "Thompson Cooling Pty Ltd",
+  "vendor_abn": "34 981 692 546",
+  "bill_to_name": "Daikin Australia Pty Ltd",
+  "subtotal": "390.00",
+  "gst_total": "39.00",
+  "invoice_total": "429.00",
+  "payments": "0.00",
+  "amount_due": "429.00"
+}
